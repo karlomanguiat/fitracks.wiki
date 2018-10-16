@@ -1,0 +1,1 @@
+The project deliverables for CS 191/192 software engineering courses of the Department of Computer Science, College of Engineering, University of the Philippines, Diliman under the guidance of Ma. Rowena C. Solamo for the 1st and 2nd Semester of the academic year <2018-2019>.
